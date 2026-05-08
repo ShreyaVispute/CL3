@@ -1,3 +1,6 @@
+'''Implement Union, Intersection, Complement and Difference operations on fuzzy sets. Also create 
+fuzzy relations by Cartesian product of any two fuzzy sets and perform max-min composition on any 
+two fuzzy relations.'''
 # Fuzzy Sets
 A = [0.2, 0.5, 0.7, 1.0]
 B = [0.3, 0.6, 0.8, 0.4]
